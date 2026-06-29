@@ -1,0 +1,47 @@
+{
+  "chain": "base",
+  "protocol": "uniswap_v3",
+  "pool": "WETH/CBBTC/500",
+  "base_token_symbol": "WETH",
+  "quote_token_symbol": "CBBTC",
+  "range_width_pct": "0.10",
+  "target_portfolio_pct": "0.20",
+  "max_position_usd": "10",
+  "min_position_usd": "1",
+  "max_exposure_pct": "0.40",
+  "max_slippage_bps": "50",
+  "stop_loss_pct": "-0.15",
+  "il_stop_loss_pct": "-15",
+  "take_profit_pcts": [
+    "0.2",
+    "0.5"
+  ],
+  "time_horizon_hours": "168",
+  "rebalance_tolerance_pct": "0.10",
+  "deploy_buffer_pct": "0.05",
+  "force_action": "",
+  "force_position_id": null,
+  "force_rebalance_from_token": "WETH",
+  "force_rebalance_pct": "0.25",
+  "token_funding": [
+    {
+      "symbol": "WETH",
+      "address": "0x4200000000000000000000000000000000000006",
+      "chain": "base",
+      "amount": "5",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "CBBTC",
+      "address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "chain": "base",
+      "amount": "5",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "ETH": 25,
+    "WETH": 10,
+    "CBBTC": 1
+  }
+}
